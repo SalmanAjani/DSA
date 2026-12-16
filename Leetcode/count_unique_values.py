@@ -7,7 +7,7 @@ Modify nums in-place so that its first k elements contain each distinct value ex
 Return k.
 Only the first k elements of nums are checked. The remaining elements can have any value, and you do not need to change the length of the array.
 
-Solution without 2 pointers:
+Solution without 2 pointers: Time - O(n), Space - O(1)
 def countUniqueValues(arr):
     if len(arr) == 0:
         return 0
@@ -19,11 +19,8 @@ def countUniqueValues(arr):
 
     return total
 
-Time - O(n), Space - O(1)
 
-Solution with 2 pointers:
-Time - O(n)
-Space - O(1)
+Solution with 2 pointers: Time - O(n), Space - O(1)
 """
 
 
