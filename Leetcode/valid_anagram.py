@@ -2,8 +2,6 @@
 242. Valid Anagram
 Given two strings s and t, return true if t is an anagram of s, and false otherwise.
 
-TC - O(n)
-
 def isAnagram(self, s: str, t: str) -> bool:
     if len(s) != len(t):
         return False
@@ -24,6 +22,10 @@ def isAnagram(self, s: str, t: str) -> bool:
             return False
 
     return True
+
+For both solutions:
+Time Complexity: O(n), where n is the length of the strings.
+Space Complexity: O(k)
 """
 
 
